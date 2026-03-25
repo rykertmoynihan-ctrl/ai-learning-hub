@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI学习笔记 - 我的AI学习之旅</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">🤖</span>
+                <span class="logo-text">AI学习笔记</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">首页</a></li>
+                <li><a href="#notes" class="nav-link">学习笔记</a></li>
+                <li><a href="#projects" class="nav-link">我的项目</a></li>
+                <li><a href="#about" class="nav-link">关于我</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主页英雄区 -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="gradient-text">探索AI的无限可能</span>
+            </h1>
+            <p class="hero-subtitle">
+                记录我的AI学习历程，分享用AI创造的精彩项目
+            </p>
+            <div class="hero-buttons">
+                <a href="#notes" class="btn btn-primary">浏览笔记</a>
+                <a href="#projects" class="btn btn-secondary">查看项目</a>
+            </div>
+        </div>
+        <div class="hero-decoration">
+            <div class="floating-card card-1">🧠 机器学习</div>
+            <div class="floating-card card-2">🎨 AI绘图</div>
+            <div class="floating-card card-3">💻 编程助手</div>
+            <div class="floating-card card-4">📝 智能写作</div>
+        </div>
+    </section>
+
+    <!-- 统计区 -->
+    <section class="stats">
+        <div class="stats-container">
+            <div class="stat-item">
+                <span class="stat-number" data-target="15">0</span>
+                <span class="stat-label">学习笔记</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="5">0</span>
+                <span class="stat-label">实战项目</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="30">0</span>
+                <span class="stat-label">学习天数</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 学习笔记区 -->
+    <section id="notes" class="notes-section">
+        <div class="section-header">
+            <h2 class="section-title">📚 学习笔记</h2>
+            <p class="section-subtitle">记录每一个知识点，见证成长轨迹</p>
+        </div>
+        
+        <!-- 分类标签 -->
+        <div class="category-tags">
+            <button class="tag active" data-category="all">全部</button>
+            <button class="tag" data-category="prompt">Prompt工程</button>
+            <button class="tag" data-category="model">AI模型</button>
+            <button class="tag" data-category="coding">AI编程</button>
+            <button class="tag" data-category="theory">理论知识</button>
+        </div>
+
+        <!-- 笔记卡片网格 -->
+        <div class="notes-grid" id="notesGrid">
+            <!-- 笔记卡片将通过JS动态加载 -->
+        </div>
+    </section>
+
+    <!-- 项目展示区 -->
+    <section id="projects" class="projects-section">
+        <div class="section-header">
+            <h2 class="section-title">🚀 我的项目</h2>
+            <p class="section-subtitle">用AI创造，让想法落地</p>
+        </div>
+
+        <div class="projects-grid">
+            <!-- 计算器项目 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <div class="project-icon">🧮</div>
+                </div>
+                <div class="project-info">
+                    <h3 class="project-title">智能计算器</h3>
+                    <p class="project-desc">支持基础运算和科学计算的现代化计算器</p>
+                    <div class="project-tags">
+                        <span class="project-tag">HTML</span>
+                        <span class="project-tag">CSS</span>
+                        <span class="project-tag">JavaScript</span>
+                    </div>
+                    <a href="../calculator/index.html" class="project-link" target="_blank">
+                        体验项目 →
+                    </a>
+                </div>
+            </div>
+
+            <!-- 火柴人动画项目 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <div class="project-icon">🎬</div>
+                </div>
+                <div class="project-info">
+                    <h3 class="project-title">火柴人动画生成器</h3>
+                    <p class="project-desc">AI辅助的火柴人动画制作工具</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Python</span>
+                        <span class="project-tag">Manim</span>
+                        <span class="project-tag">动画</span>
+                    </div>
+                    <a href="#" class="project-link" onclick="showComingSoon()">
+                        查看详情 →
+                    </a>
+                </div>
+            </div>
+
+            <!-- 数学题目系统 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <div class="project-icon">📐</div>
+                </div>
+                <div class="project-info">
+                    <h3 class="project-title">AI数学题目系统</h3>
+                    <p class="project-desc">智能识别和解析数学题目的系统</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Python</span>
+                        <span class="project-tag">Flask</span>
+                        <span class="project-tag">OCR</span>
+                    </div>
+                    <a href="#" class="project-link" onclick="showComingSoon()">
+                        查看详情 →
+                    </a>
+                </div>
+            </div>
+
+            <!-- Todo应用 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <div class="project-icon">✅</div>
+                </div>
+                <div class="project-info">
+                    <h3 class="project-title">待办事项管理</h3>
+                    <p class="project-desc">简洁高效的待办事项管理工具</p>
+                    <div class="project-tags">
+                        <span class="project-tag">HTML</span>
+                        <span class="project-tag">CSS</span>
+                        <span class="project-tag">JavaScript</span>
+                    </div>
+                    <a href="../todo-demo.html" class="project-link" target="_blank">
+                        体验项目 →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <div class="about-image">
+                <div class="avatar">👨‍💻</div>
+            </div>
+            <div class="about-content">
+                <h2 class="section-title">关于我</h2>
+                <p class="about-text">
+                    我是一名AI爱好者，正在探索人工智能的无限可能。
+                    这里记录了我的学习历程、实践项目和心得体会。
+                    希望我的分享能够帮助到同样对AI感兴趣的你。
+                </p>
+                <div class="social-links">
+                    <a href="#" class="social-link" title="GitHub">
+                        <span>📦</span>
+                    </a>
+                    <a href="#" class="social-link" title="邮箱">
+                        <span>📧</span>
+                    </a>
+                    <a href="#" class="social-link" title="微信">
+                        <span>💬</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p class="footer-text">
+                © 2024 AI学习笔记 | 用 ❤️ 和 AI 一起创造
+            </p>
+            <p class="footer-subtext">
+                本站使用 GitHub Pages 免费托管
+            </p>
+        </div>
+    </footer>
+
+    <!-- 提示弹窗 -->
+    <div id="toast" class="toast">
+        <span class="toast-message"></span>
+    </div>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
